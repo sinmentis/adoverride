@@ -36,4 +36,8 @@ Settings stay local. No ads or analytics. Turn the extension off to restore the 
 
 *Real Azure DevOps pages with sample data. Each comparison uses the same content, font size, and window size. Measurements apply only to the example shown. Click an image to see it full size.*
 
+If ADOverride is useful to you, you can buy me a coffee on Ko-fi.
+
+[![Support me on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/sinmentis)
+
 [Privacy](PRIVACY.md) | [Contributing](CONTRIBUTING.md) | [Security](SECURITY.md) | [MIT](LICENSE)
